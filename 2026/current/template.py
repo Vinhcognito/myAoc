@@ -3,7 +3,7 @@ import sys
 from aocd.examples import Example
 from aocd.models import Puzzle
 
-# data: str = sys.stdin.read()
+# data: str = sys.stdin.read().strip()
 
 
 # data: str = Puzzle(2025, day=1).examples[0].input_data
@@ -16,8 +16,7 @@ def part_one(data: str):
 
 
 def part_two(data: str):
-    lines = data.split("\n")
-    print(lines)
+    pass
 
 
 print(part_one(data))
