@@ -30,11 +30,8 @@ def part_two(data: str):
     for line in lines:
         c[line] += 1
 
-    li = list(c.items())
-    least = sorted(li, key=lambda t: t[1])[:3]
-
     answer = 1
-    for s in least:
+    for s in c.most_common()[-3:]:
         answer *= int(s[0])
 
     return answer
