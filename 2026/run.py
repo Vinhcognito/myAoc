@@ -15,7 +15,7 @@ def download_inputs():
     current_date = datetime.now()
 
     # For testing:
-    current_date = datetime(2025, 12, 2)
+    # current_date = datetime(2025, 12, 2)
 
     # Ensure we're in December
     if current_date.month != 12:
