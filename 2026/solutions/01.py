@@ -18,7 +18,7 @@ def part_one(data: str):
         c[line] += 1
 
     answer = 1
-    for s in c.most_common(3):
+    for s in c.most_common()[:3]:
         answer *= int(s[0])
 
     return answer
