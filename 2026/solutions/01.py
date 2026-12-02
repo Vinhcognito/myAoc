@@ -1,8 +1,8 @@
 import sys
 from collections import Counter
 
-from aocd.examples import Example
-from aocd.models import Puzzle
+# from aocd.examples import Example
+# from aocd.models import Puzzle
 
 data: str = sys.stdin.read().strip()
 
