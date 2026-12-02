@@ -4,7 +4,7 @@ from collections import Counter
 # from aocd.examples import Example
 # from aocd.models import Puzzle
 
-data: str = sys.stdin.read().strip()
+# data: str = sys.stdin.read().strip()
 
 
 # data: str = Puzzle(2025, day=1).examples[0].input_data
@@ -37,5 +37,5 @@ def part_two(data: str):
     return answer
 
 
-print(part_one(data))
-print(part_two(data))
+# print(part_one(data))
+# print(part_two(data))
