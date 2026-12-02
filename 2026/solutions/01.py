@@ -1,4 +1,3 @@
-import sys
 from collections import Counter
 
 # from aocd.examples import Example
